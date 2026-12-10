@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Witness Interview Recordings | Case MD-26-0901 | Miami-Dade Police Department</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  Technician log, Frankie Long recording: shop receipt on file for two
+  milkshakes, time stamped inside the stated alibi window.
+-->
+<style>
+:root{--navy:#0b2545;--blue:#13508f;--sky:#e8eff8;--gold:#b8892a;--red:#9b1c1c;--text:#1c2733;--muted:#556270;--line:#c9d2dd;--bg:#f3f5f8;--white:#fff;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Public Sans",Arial,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{margin:0}
+h1,h2{font-family:Merriweather,Georgia,serif;line-height:1.25;color:var(--navy)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.site{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}
+header.site .wrap{padding-top:14px;padding-bottom:14px}
+header.site strong{font-family:Merriweather,Georgia,serif;font-size:20px}
+header.site span{display:block;font-size:14px;color:#b8c7de}
+.banner{background:var(--red);color:#fff;font-size:15px}
+.banner .wrap{padding-top:9px;padding-bottom:9px}
+.crumbs{font-size:14px;color:var(--muted);margin:22px 0 10px}
+h2.t{font-size:clamp(26px,5vw,36px);cursor:default;-webkit-tap-highlight-color:transparent;user-select:none}
+.lede{max-width:70ch;color:#33414f;margin:12px 0 22px}
+.tech{display:none;margin:0 0 22px;padding:12px 16px;background:#fff8e3;border-left:4px solid var(--gold);font-size:15.5px}
+.tech.show{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--blue);padding:16px 18px 18px}
+.card h3{font-size:18px;color:var(--navy)}
+.rel{font-size:14px;color:var(--muted);margin:3px 0 12px}
+audio{width:100%;height:40px}
+.num{font-size:13px;color:var(--muted);margin-top:8px}
+.miss{display:none;font-size:14px;color:var(--red);margin-top:6px}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+footer{margin-top:44px;background:var(--navy);color:#c4d1e6;padding:24px 0;font-size:14.5px;border-top:4px solid var(--gold)}
+footer a{color:#e3c26b}
+details.log summary{cursor:pointer;color:#e3c26b;padding:6px 0}
+details.log ul{background:#0f305c;border-left:3px solid var(--gold);padding:12px 14px 12px 32px;margin:6px 0 0;color:#fff}
+details.log li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><strong>Miami-Dade Police Department</strong><span>Homicide Bureau &middot; Recorded Statements</span></div></header>
+<div class="banner"><div class="wrap"><strong>Active homicide investigation.</strong> Case MD-26-0901. Recorded statements released to the public.</div></div>
+
+<main class="wrap">
+  <div class="crumbs"><a href="index.html">Case MD-26-0901</a> &rsaquo; Recorded statements</div>
+  <h2 class="t" id="ttl">Witness interview recordings</h2>
+  <p class="lede">Each person of interest was asked where they were on the night of August 31 into September 1. Their answers were recorded by the Homicide Bureau. Statements are presented as given and have not all been verified. Press play on a card to listen.</p>
+  <div class="tech" id="tech" role="note"><strong>Technician note:</strong> Faint background sound on the Reverend&rsquo;s recording is consistent with a second person present in the booth.</div>
+
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0 0 10px"><a href="index.html">Return to case MD-26-0901</a></p>
+    <details class="log">
+      <summary>Recording log addendum (3)</summary>
+      <ul>
+        <li>Casino CCTV shows the owner leaving his office during the evening and meeting an unidentified man. The meeting is not mentioned in his statement.</li>
+        <li>A parish volunteer recalls the butler arriving at the church visibly agitated and in a hurry.</li>
+        <li>Casino pit records show the house dealer&rsquo;s table was briefly covered by another dealer during the evening. No reason was recorded.</li>
+      </ul>
+    </details>
+    <p style="margin:14px 0 0">This is a fictional website created for a cruise murder mystery game. All persons and businesses named are fictional or used fictitiously.</p>
+  </div>
+</footer>
+
+<script>
+  // Folder that holds the audio files, relative to this page. Use "" if they sit next to it.
+  var AUDIO_FOLDER = "audio/";
+  // File types to try, in order.
+  var TYPES = [["mp3","audio/mpeg"],["m4a","audio/mp4"],["wav","audio/wav"]];
+
+  // file = exact file name without the extension (case matters on GitHub Pages)
+  var PEOPLE = [
+    ["Herbert","Herbert Dopesalot","Butler to EJ"],
+    ["Shirl","Shirl Dopesalot","Maid to EJ"],
+    ["Stuart","Stuart Dopesalot","Child of household staff"],
+    ["Pearl","Pearl Coombs","Spouse of EJ; bottle server, Se\u00f1or Boobies"],
+    ["Bertha","Bertha Coombs","Child of EJ and Pearl Coombs"],
+    ["JE","J.E. Coombs","Coombs family. Relationship under review."],
+    ["Molly","Molly Wiggins","Nanny to the Coombs children"],
+    ["Don","Donald \u201cThe Don\u201d","Owner, Se\u00f1or Boobies Casino"],
+    ["Michelle","Michelle","Teller, Se\u00f1or Boobies Casino"],
+    ["Gino","Gino \u201cThe Killer\u201d Salvini","House dealer, Se\u00f1or Boobies Casino"],
+    ["VIC E","Vic E.","Patron, Se\u00f1or Boobies Casino"],
+    ["ANITA","Anita Check","Reporting party (911 caller)"],
+    ["PETER","Reverend Wanda Peter","Local clergy"],
+    ["FRANKIE","Frankie Long","Employee, hot dog shop frequented by EJ"]
+  ];
+
+  var grid=document.getElementById('grid');
+  PEOPLE.forEach(function(p,i){
+    var card=document.createElement('article');card.className='card';
+    var h=document.createElement('h3');h.textContent=p[1];
+    var r=document.createElement('div');r.className='rel';r.textContent=p[2];
+    var a=document.createElement('audio');a.controls=true;a.preload='none';
+    a.setAttribute('aria-label','Recorded statement of '+p[1]);
+    TYPES.forEach(function(t){
+      var s=document.createElement('source');
+      s.src=AUDIO_FOLDER+encodeURIComponent(p[0])+'.'+t[0];
+      s.type=t[1];a.appendChild(s);
+    });
+    var miss=document.createElement('div');miss.className='miss';
+    miss.textContent='Recording unavailable right now.';
+    a.addEventListener('error',function(e){if(e.target.tagName==='SOURCE'&&e.target.parentNode.lastChild===e.target){miss.style.display='block';}},true);
+    var n=document.createElement('div');n.className='num';n.textContent='Statement '+(i+1)+' of '+PEOPLE.length;
+    [h,r,a,miss,n].forEach(function(x){card.appendChild(x);});
+    grid.appendChild(card);
+  });
+
+  // Only one recording plays at a time.
+  document.addEventListener('play',function(e){
+    document.querySelectorAll('audio').forEach(function(x){if(x!==e.target)x.pause();});
+  },true);
+
+  // Triple-tap the page heading to show the technician note.
+  var ttl=document.getElementById('ttl'),c=0,t;
+  ttl.addEventListener('click',function(){
+    c++;clearTimeout(t);
+    if(c>=3){document.getElementById('tech').classList.add('show');c=0;}
+    else{t=setTimeout(function(){c=0;},700);}
+  });
+</script>
+</body>
+</html>
