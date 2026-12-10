@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miami-Dade Police Department | Homicide Bureau | Case MD-26-0901</title>
+<meta name="description" content="Miami-Dade Police Department public case page for Case MD-26-0901, the death of EJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  Reviewers: the case number is more than a number. Try it three times.
+  Evidence Item 4 (supplemental): casino chip from the Señor Boobies VIP rack,
+  recovered beneath the living room couch cushions. Serial number ends in 07.
+-->
+<style>
+:root{
+  --navy:#0b2545; --blue:#13508f; --sky:#e8eff8; --gold:#b8892a; --red:#9b1c1c;
+  --text:#1c2733; --muted:#556270; --line:#c9d2dd; --bg:#f3f5f8; --white:#fff;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Public Sans",Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{margin:0}
+h1,h2{font-family:Merriweather,Georgia,serif;line-height:1.25;color:var(--navy)}
+h3{font-weight:700;line-height:1.3;color:var(--navy)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Top utility strip */
+.gov{background:#e6ebf2;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.gov .wrap{display:flex;gap:12px;justify-content:space-between;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+
+/* Header */
+header.site{background:var(--navy);color:#fff}
+header.site .wrap{display:flex;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.seal{all:unset;box-sizing:border-box;cursor:pointer;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e3c26b,var(--gold));border:3px solid #fff;color:var(--navy);display:grid;place-items:center;text-align:center;font-weight:700;font-size:12px;line-height:1.1;flex:none}
+.seal:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.brand h1{font-family:Merriweather,Georgia,serif;color:#fff;font-size:24px}
+.brand p{margin:2px 0 0;font-size:14px;color:#b8c7de}
+.notice{display:none;background:#fff8e3;border-bottom:3px solid var(--gold);padding:14px 0;font-size:15px}
+.notice.open{display:block}
+
+nav.main{background:#0f305c;border-top:1px solid #234a7c}
+nav.main ul{list-style:none;margin:0 auto;padding:0 20px;max-width:1120px;display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch}
+nav.main a{display:block;color:#fff;text-decoration:none;padding:13px 16px;font-size:15px;font-weight:500;white-space:nowrap;border-bottom:3px solid transparent}
+nav.main a:hover{background:#17407a;border-bottom-color:var(--gold)}
+
+/* Alert */
+.banner{background:var(--red);color:#fff;font-size:15px}
+.banner .wrap{padding-top:10px;padding-bottom:10px}
+
+/* Intro */
+.intro{background:var(--white);border-bottom:1px solid var(--line);padding:36px 0 32px}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:12px}
+.intro h2{font-size:clamp(28px,5vw,40px)}
+.intro .lede{max-width:68ch;margin:14px 0 0;color:#33414f}
+
+.summary{margin-top:26px;border:1px solid var(--line);background:var(--white);width:100%;border-collapse:collapse}
+.summary th,.summary td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.summary tr:last-child th,.summary tr:last-child td{border-bottom:0}
+.summary th{width:220px;background:var(--sky);font-weight:600;color:var(--navy)}
+@media(max-width:600px){
+  .summary,.summary tbody,.summary tr,.summary th,.summary td{display:block;width:100%}
+  .summary th{border-bottom:0;padding-bottom:4px}
+  .summary td{padding-top:4px}
+}
+
+section{padding:40px 0 12px}
+section>.wrap>h2{font-size:28px;padding-bottom:10px;border-bottom:3px solid var(--gold);display:inline-block}
+.sub{color:var(--muted);max-width:72ch;margin:14px 0 22px}
+
+/* Detective */
+.lead{display:grid;grid-template-columns:104px 1fr;gap:22px;background:var(--white);border:1px solid var(--line);border-left:6px solid var(--blue);padding:22px}
+.avatar{width:104px;height:124px;background:var(--sky);border:1px solid var(--line);display:grid;place-items:center;color:var(--blue)}
+.lead h3{font-size:22px}
+.lead .title{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.lead blockquote{margin:12px 0 0;padding-left:14px;border-left:3px solid var(--gold);font-style:italic;color:#33414f}
+@media(max-width:520px){.lead{grid-template-columns:1fr}.avatar{width:84px;height:100px}}
+
+/* Persons */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--blue);padding:16px 18px 18px;display:flex;flex-direction:column}
+.card h3{font-size:18px}
+.rel{font-size:14px;color:var(--muted);margin:3px 0 10px}
+.card p{margin:0 0 12px;font-size:15.5px;flex:1}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;background:var(--sky);color:var(--navy);padding:3px 10px;border-radius:3px}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+
+/* Evidence */
+.log{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line)}
+.log th,.log td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.log thead th{background:var(--navy);color:#fff;font-size:14px;font-weight:600}
+.log tbody th{width:90px;color:var(--navy)}
+@media(max-width:600px){
+  .log thead{display:none}
+  .log,.log tbody,.log tr,.log th,.log td{display:block;width:100%}
+  .log tr{border-bottom:1px solid var(--line);padding:10px 0}
+  .log tbody th,.log td{border:0;padding:4px 16px;width:100%}
+}
+span.redact{background:#111;color:#111;padding:1px 6px;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone;cursor:default}
+.forensic{margin-top:12px;padding:12px 14px;background:#fff8e3;border-left:4px solid var(--gold);font-size:15px}
+.forensic[hidden]{display:none}
+
+/* Info boxes */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.box{background:var(--white);border:1px solid var(--line);padding:22px}
+.box h3{font-size:20px;margin-bottom:10px}
+.box ul{margin:0;padding-left:20px}
+.box li{margin-bottom:10px}
+.box .date{font-weight:600;color:var(--navy)}
+
+/* Footer */
+footer{background:var(--navy);color:#c4d1e6;margin-top:44px;padding:32px 0 26px;font-size:14.5px}
+footer h3{color:#fff;font-size:15px;margin-bottom:8px}
+footer .fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:6px}
+footer a{color:#c4d1e6}
+footer hr{border:0;border-top:1px solid #29466f;margin:22px 0}
+details.addendum{margin-top:6px}
+details.addendum summary{cursor:pointer;color:#e3c26b;padding:6px 0}
+details.addendum p{background:#0f305c;border-left:3px solid var(--gold);padding:12px 14px;margin:6px 0 0;color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="gov">
+  <div class="wrap"><span>Miami-Dade County, Florida</span><span>Public Records Notice &middot; Case information current as of December 2026</span></div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <button class="seal" type="button" aria-expanded="false" aria-controls="sergeant" aria-label="Department seal. Select to read a note from the desk sergeant.">MDPD<br>Est.<br>1836</button>
+    <div class="brand">
+      <h1>Miami-Dade Police Department</h1>
+      <p>Homicide Bureau &middot; Public Information Office</p>
+    </div>
+  </div>
+</header>
+
+<div class="notice" id="sergeant" role="region" aria-label="Note from the desk sergeant">
+  <div class="wrap"><strong>Desk sergeant&rsquo;s note:</strong> In our experience, the person who places the call to police is seldom the person responsible. Seldom, not never.</div>
+</div>
+
+<nav class="main" aria-label="Primary">
+  <ul>
+    <li><a href="#summary">Case summary</a></li>
+    <li><a href="#detective">Lead detective</a></li>
+    <li><a href="#persons">Persons of interest</a></li>
+    <li><a href="#evidence">Evidence log</a></li>
+    <li><a href="#tips">Public notices</a></li>
+  </ul>
+</nav>
+
+<div class="banner" role="status"><div class="wrap"><strong>Active homicide investigation.</strong> Case MD-26-0901. The suspect is not in custody.</div></div>
+
+<main id="main">
+
+  <div class="intro" id="summary">
+    <div class="wrap">
+      <div class="crumbs">Home &rsaquo; Homicide Bureau &rsaquo; Active cases &rsaquo; MD-26-0901</div>
+      <h2>Case MD-26-0901: The death of EJ</h2>
+      <p class="lede">EJ was found deceased inside his residence on September 1, 2026. The Homicide Bureau has opened an investigation. The cause of death has not been released to the public. Anyone with information about EJ or the events surrounding his death is asked to contact Detective Ivan Locke.</p>
+      <table class="summary">
+        <tbody>
+          <tr><th scope="row">Case number</th><td><span id="casenum">MD-26-0901</span><div class="forensic" id="forensic" hidden><strong>Forensics note:</strong> Two sets of fingerprints were lifted from the scene. Only one set has been matched to a person connected to the household.</div></td></tr>
+          <tr><th scope="row">Decedent</th><td>EJ</td></tr>
+          <tr><th scope="row">Date of incident</th><td>September 1, 2026</td></tr>
+          <tr><th scope="row">Location</th><td>Decedent&rsquo;s residence</td></tr>
+          <tr><th scope="row">Cause of death</th><td>Withheld pending investigation</td></tr>
+          <tr><th scope="row">Case status</th><td>Open. Suspect not in custody.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <section id="detective">
+    <div class="wrap">
+      <h2>Lead detective</h2>
+      <p class="sub">Assigned by the Homicide Bureau. Direct all information about this case to the detective below.</p>
+      <div class="lead">
+        <div class="avatar" aria-hidden="true">
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c0-4.7 3.8-7.5 8.5-7.5s8.5 2.8 8.5 7.5z"/></svg>
+        </div>
+        <div>
+          <h3>Detective Ivan Locke</h3>
+          <div class="title">Homicide Bureau, Lead Investigator</div>
+          <p style="margin:0">Detective Locke is assigned to Case MD-26-0901 and is the point of contact for witnesses and persons of interest.</p>
+          <blockquote>&ldquo;I&rsquo;ve unlocked the case.&rdquo;</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="persons">
+    <div class="wrap">
+      <h2>Persons of interest</h2>
+      <p class="sub">The following individuals have been identified as connected to the decedent or to the events surrounding his death. Inclusion on this list does not indicate guilt. Information is limited to what has been cleared for public release.</p>
+      <div class="grid">
+
+        <article class="card"><h3>Herbert Dopesalot</h3><div class="rel">Butler to EJ</div><p>Employed in the household and present on the property in the days before the incident. Alibi is under review.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Shirl Dopesalot</h3><div class="rel">Maid to EJ</div><p>Household staff member. Reports that the residence was in good order at last visit.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Stuart Dopesalot</h3><div class="rel">Child of household staff</div><p>Frequently present at the residence. A formal interview has not yet taken place.</p><span class="tag">Interview pending</span></article>
+
+        <article class="card"><h3>Pearl Coombs</h3><div class="rel">Spouse of EJ; bottle server, Se&ntilde;or Boobies Casino</div><p>Surviving spouse of the decedent. Works the VIP floor at the casino. Cooperating with investigators.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Bertha Coombs</h3><div class="rel">Child of EJ and Pearl Coombs</div><p>Member of the immediate family. A formal interview has not yet taken place.</p><span class="tag">Interview pending</span></article>
+
+        <article class="card"><h3>J.E. Coombs</h3><div class="rel">Coombs family. Relationship to EJ under review.</div><p>Records for this individual are incomplete. Current whereabouts have not been confirmed.</p><span class="tag">Whereabouts unconfirmed</span></article>
+
+        <article class="card"><h3>Molly Wiggins</h3><div class="rel">Nanny to the Coombs children</div><p>Cares for the children of the household and was regularly present at the residence.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Donald &ldquo;The Don&rdquo;</h3><div class="rel">Owner, Se&ntilde;or Boobies Casino; employer of EJ</div><p>Owner of the establishment where EJ was employed. Has retained legal counsel.</p><span class="tag">Counsel retained</span></article>
+
+        <article class="card"><h3>Michelle</h3><div class="rel">Teller, Se&ntilde;or Boobies Casino</div><p>Works the cashier cage at the casino. Employment records have been requested.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Gino &ldquo;The Killer&rdquo; Salvini</h3><div class="rel">House dealer, Se&ntilde;or Boobies Casino</div><p>Dealer at the casino. The nickname is believed to refer to his card play.</p><span class="tag">Interviewed</span></article>
+
+        <article class="card"><h3>Vic E.</h3><div class="rel">Patron, Se&ntilde;or Boobies Casino</div><p>Regular patron of the casino, known to the department. A formal interview has not yet taken place.</p><span class="tag">Interview pending</span></article>
+
+        <article class="card"><h3>Anita Check</h3><div class="rel">Reporting party (911 caller)</div><p>Placed the call to police. Was photographing the decedent&rsquo;s vehicle at the time of the call.</p><span class="tag">Witness</span></article>
+
+        <article class="card"><h3>Reverend Wanda Peter</h3><div class="rel">Local clergy</div><p>Acquainted with the decedent. Has declined to discuss private conversations.</p><span class="tag">Declined comment</span></article>
+
+        <article class="card"><h3>Frankie Long</h3><div class="rel">Employee, hot dog shop frequented by EJ</div><p>Knew the decedent as a regular customer. Purchase history has been requested.</p><span class="tag">Interviewed</span></article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="evidence">
+    <div class="wrap">
+      <h2>Public evidence log</h2>
+      <p class="sub">Items cleared for public release by the Homicide Bureau.</p>
+      <table class="log">
+        <thead><tr><th scope="col">Item</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>One luxury automobile (Lamborghini) registered to the decedent. Vehicle was not located at the residence.</td></tr>
+          <tr><th scope="row">2</th><td>911 call logged from the scene. Reporting party: Anita Check.</td></tr>
+          <tr><th scope="row">3</th><td>One receipt recovered from a coat belonging to household staff. Timestamp is smudged. Location is illegible.</td></tr>
+          <tr><th scope="row">4</th><td>One casino chip from the Se&ntilde;or Boobies VIP rack recovered at the scene. Casino records show <span class="redact" role="text" aria-label="Redacted">VIP privileges were revoked for several patrons on 8/18 following an altercation at the tables</span>.</td></tr>
+          <tr><th scope="row">5</th><td>Partially eaten hot dog recovered from the kitchen. Sent for analysis. Cause of death withheld.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <h2>Public notices</h2>
+      <p class="sub">&nbsp;</p>
+      <div class="cols">
+        <div class="box">
+          <h3>Provide information</h3>
+          <p>If you have information about this case, report it in person to Detective Ivan Locke. Please reference case number <strong>MD-26-0901</strong>.</p>
+          <p style="margin-bottom:0">Individuals with knowledge of this case are advised not to discuss it with other persons of interest.</p>
+        </div>
+        <div class="box">
+          <h3>News releases</h3>
+          <ul>
+            <li><span class="date">September 2.</span> The department confirms an investigation into the death of EJ.</li>
+            <li><span class="date">September 3.</span> Residents are reminded not to disturb vehicles or property at an active scene.</li>
+            <li><span class="date">September 5.</span> Detective Ivan Locke is named lead investigator.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><h3>Homicide Bureau</h3><ul><li>Active cases</li><li>Cold cases</li><li>Victim services</li></ul></div>
+      <div><h3>Resources</h3><ul><li>Public records requests</li><li>Accessibility</li><li>Privacy policy</li></ul></div>
+      <div>
+        <h3>Records</h3>
+        <details class="addendum">
+          <summary>Records addendum (1)</summary>
+          <p>The household staff receipt shows a purchase made on the day before EJ was found. The time of purchase cannot be read.</p>
+        </details>
+      </div>
+    </div>
+    <hr>
+    <p style="margin:0">This is a fictional website created for a cruise murder mystery game. Miami-Dade Police Department, Se&ntilde;or Boobies Casino, and all persons named are fictional or used fictitiously.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.seal').addEventListener('click',function(){
+    var o=this.getAttribute('aria-expanded')==='true';
+    this.setAttribute('aria-expanded',o?'false':'true');
+    document.getElementById('sergeant').classList.toggle('open',!o);
+  });
+  var cn=document.getElementById('casenum'),n=0,t;
+  cn.addEventListener('click',function(){
+    n++;clearTimeout(t);
+    if(n>=3){document.getElementById('forensic').hidden=false;n=0;}
+    else{t=setTimeout(function(){n=0;},700);}
+  });
+</script>
+</body>
+</html>
