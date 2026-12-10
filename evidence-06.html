@@ -32,6 +32,8 @@ h2.t{font-size:clamp(26px,5vw,34px)}
 @media(max-width:560px){.meta,.meta tbody,.meta tr,.meta th,.meta td{display:block;width:100%}.meta th{border-bottom:0;padding-bottom:3px}.meta td{padding-top:3px}}
 .note{background:#fbf6e4;border:1px solid #e0d6b0;box-shadow:0 2px 0 #e0d6b0,0 5px 14px rgba(0,0,0,.12);padding:28px 26px;margin:24px 0;transform:rotate(-.4deg)}
 .note .cipher{font-family:"Special Elite","Courier New",monospace;font-size:clamp(19px,4.6vw,26px);line-height:1.8;letter-spacing:.06em;color:#2a2a2a;word-break:break-word;margin:0}
+.note .decoded{font-family:"Special Elite","Courier New",monospace;font-size:clamp(19px,4.6vw,26px);line-height:1.8;letter-spacing:.06em;color:#13508f;word-break:break-word;margin:6px 0 0;padding-top:8px;border-top:1px dashed #cdbf8c;min-height:1.8em}
+.cell input.dup{border-color:var(--red);background:#fdeaea}
 .note .stain{font-size:13px;color:#8a7f58;margin-top:14px;font-family:"Public Sans",sans-serif}
 h3{font-size:19px;color:var(--navy);margin:30px 0 8px}
 .analyst{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--blue);padding:16px 18px}
@@ -68,7 +70,8 @@ footer a{color:#e3c26b}
   </table>
 
   <div class="note" role="img" aria-label="Scan of a handwritten note written in code">
-    <p class="cipher">UPCN UPSPOSBVP. YKT ACVP HY OABL RTS JKS HP. OABL 07 WCQ CGG SAPY GPIS HP KJ 8/18. SAP AKTQP CGWCYQ WBJQ TJSBG BS UKPQJS. B WCQ KJ SAP IGKKN CS 11 LH KJ 8/31. QK WPNP C GKS KI LPKLGP. B GBFP WCSOABJE YKT LGCY UPSPOSBVP. QPP YKT CS SAP SCRGPQ.</p>
+    <p class="cipher">OABL 07 OCHP INKH SAP 8/18 IBEAS. QKHPKJP WBSAKTS VBL QSCSTQ WCQ QSBGG KJ SAP IGKKN CS 11 LH KJ 8/31. PD QCW SAPH SAPNP.</p>
+    <p class="decoded" id="dec" aria-live="polite" aria-label="Working translation"></p>
     <div class="stain">Scan of original. Numerals appear unaltered.</div>
   </div>
 
@@ -81,7 +84,7 @@ footer a{color:#e3c26b}
 
   <h3>Worksheet</h3>
   <div class="sheet">
-    <p style="margin-top:0"><small>Write the keyword first, skipping repeated letters, then finish with the unused letters of the alphabet in order. The letter above each box is the plain letter. The box is its coded letter.</small></p>
+    <p style="margin-top:0"><small>Write the keyword first, skipping repeated letters, then finish with the unused letters of the alphabet in order. The letter above each box is the plain letter. The box is its coded letter. The note above translates as you fill the boxes in. Letters not yet decoded show as underscores.</small></p>
     <div id="rows"></div>
     <button class="clear" type="button" id="clr">Clear worksheet</button>
   </div>
@@ -96,18 +99,52 @@ footer a{color:#e3c26b}
 
 <script>
   var L='ABCDEFGHIJKLMNOPQRSTUVWXYZ',wrap=document.getElementById('rows');
+  var cipherText=document.querySelector('.cipher').textContent;
+  var dec=document.getElementById('dec');
   for(var r=0;r<2;r++){
     var row=document.createElement('div');row.className='row';
     for(var i=r*13;i<r*13+13;i++){
       var c=document.createElement('div');c.className='cell';
-      c.innerHTML='<b>'+L[i]+'</b><input maxlength="1" aria-label="Coded letter for '+L[i]+'" autocomplete="off" autocapitalize="characters">';
+      c.innerHTML='<b>'+L[i]+'</b><input maxlength="1" data-plain="'+L[i]+'" aria-label="Coded letter for '+L[i]+'" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false">';
       row.appendChild(c);
     }
     wrap.appendChild(row);
   }
-  document.getElementById('clr').addEventListener('click',function(){
-    wrap.querySelectorAll('input').forEach(function(x){x.value='';});
+  var inputs=[].slice.call(wrap.querySelectorAll('input'));
+  function update(){
+    var map={},count={};
+    inputs.forEach(function(x){
+      var v=x.value.toUpperCase();
+      if(v){count[v]=(count[v]||0)+1;map[v]=x.getAttribute('data-plain');}
+    });
+    inputs.forEach(function(x){
+      var v=x.value.toUpperCase();
+      x.classList.toggle('dup',!!v&&count[v]>1);
+    });
+    var out='';
+    for(var k=0;k<cipherText.length;k++){
+      var ch=cipherText[k];
+      if(/[A-Z]/.test(ch)){out+=(map[ch]&&count[ch]===1)?map[ch]:'_';}
+      else{out+=ch;}
+    }
+    dec.textContent=out;
+  }
+  inputs.forEach(function(x,idx){
+    x.addEventListener('input',function(){
+      x.value=x.value.replace(/[^a-zA-Z]/g,'').toUpperCase();
+      update();
+      if(x.value&&inputs[idx+1]){inputs[idx+1].focus();}
+    });
+    x.addEventListener('keydown',function(ev){
+      if(ev.key==='Backspace'&&!x.value&&inputs[idx-1]){inputs[idx-1].focus();}
+    });
+    x.addEventListener('focus',function(){x.select();});
   });
+  document.getElementById('clr').addEventListener('click',function(){
+    inputs.forEach(function(x){x.value='';});
+    update();
+  });
+  update();
 </script>
 </body>
 </html>
