@@ -39,6 +39,7 @@ h2.t{font-size:clamp(26px,5vw,36px);cursor:default;-webkit-tap-highlight-color:t
 .rel{font-size:14px;color:var(--muted);margin:3px 0 12px}
 audio{width:100%;height:40px}
 .num{font-size:13px;color:var(--muted);margin-top:8px}
+.open{display:inline-block;font-size:14px;margin-top:8px}
 .miss{display:none;font-size:14px;color:var(--red);margin-top:6px}
 @media(max-width:380px){.grid{grid-template-columns:1fr}}
 footer{margin-top:44px;background:var(--navy);color:#c4d1e6;padding:24px 0;font-size:14.5px;border-top:4px solid var(--gold)}
@@ -78,9 +79,10 @@ details.log li{margin-bottom:6px}
 
 <script>
   // Folder that holds the audio files, relative to this page. Use "" if they sit next to it.
-  var AUDIO_FOLDER = "";
+  var AUDIO_FOLDER = "audio/";
   // File types to try, in order.
-  var TYPES = [["mp3","audio/mpeg"],["m4a","audio/mp4"],["wav","audio/wav"]];
+  // Upper-case versions are included because GitHub Pages is case-sensitive.
+  var TYPES = ["wav","WAV","mp3"];
 
   // file = exact file name without the extension (case matters on GitHub Pages)
   var PEOPLE = [
@@ -105,18 +107,22 @@ details.log li{margin-bottom:6px}
     var card=document.createElement('article');card.className='card';
     var h=document.createElement('h3');h.textContent=p[1];
     var r=document.createElement('div');r.className='rel';r.textContent=p[2];
-    var a=document.createElement('audio');a.controls=true;a.preload='none';
+    var base=AUDIO_FOLDER+encodeURIComponent(p[0]);
+    var a=document.createElement('audio');a.controls=true;a.preload='none';a.setAttribute('playsinline','');
     a.setAttribute('aria-label','Recorded statement of '+p[1]);
-    TYPES.forEach(function(t){
-      var s=document.createElement('source');
-      s.src=AUDIO_FOLDER+encodeURIComponent(p[0])+'.'+t[0];
-      s.type=t[1];a.appendChild(s);
-    });
+    var tryIdx=0;
+    a.src=base+'.'+TYPES[0];
     var miss=document.createElement('div');miss.className='miss';
-    miss.textContent='Recording unavailable right now.';
-    a.addEventListener('error',function(e){if(e.target.tagName==='SOURCE'&&e.target.parentNode.lastChild===e.target){miss.style.display='block';}},true);
+    miss.textContent='Could not load this recording. Expected file: '+AUDIO_FOLDER+p[0]+'.wav (check the folder, file name, and extension).';
+    a.addEventListener('error',function(){
+      tryIdx++;
+      if(tryIdx<TYPES.length){a.src=base+'.'+TYPES[tryIdx];a.load();}
+      else{miss.style.display='block';}
+    });
+    var open=document.createElement('a');open.className='open';open.href=base+'.'+TYPES[0];open.target='_blank';open.rel='noopener';
+    open.textContent='Trouble playing? Open the recording directly';
     var n=document.createElement('div');n.className='num';n.textContent='Statement '+(i+1)+' of '+PEOPLE.length;
-    [h,r,a,miss,n].forEach(function(x){card.appendChild(x);});
+    [h,r,a,miss,open,n].forEach(function(x){card.appendChild(x);});
     grid.appendChild(card);
   });
 
